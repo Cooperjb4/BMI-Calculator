@@ -14,7 +14,7 @@ def bmi_calculation(height_converted, weight_converted):
 def categorize_bmi(bmi):
     if bmi < 18.5:
         category = "Underweight"
-    elif 18.5 <= bmi <=24.9:
+    elif 18.6 <= bmi <=24.9:
         category = "Normal Weight"
     elif 25 <= bmi <=29.9:
         category = "Overweight"
